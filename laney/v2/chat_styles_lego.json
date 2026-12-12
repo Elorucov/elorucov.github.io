@@ -1,1 +1,1619 @@
-{"appearances":[{"id":"lego_native","sort":0,"light":{"bubble_gradient":{"angle":135,"colors":["#AF91BA","#9574A1","#7B5788","#603D6D"]},"accent_color":"#A655C3","header_tint":"#A655C3","overlay_tint":"#645669","write_bar_tint":"#A655C3"},"dark":{"bubble_gradient":{"angle":135,"colors":["#6C96B2","#5A829E","#486F8A","#365A73"]},"accent_color":"#74A0BC","header_tint":"#74A0BC","overlay_tint":"#101A25","write_bar_tint":"#74A0BC"},"is_hidden":false},{"id":"lego_forest","sort":0,"light":{"bubble_gradient":{"angle":135,"colors":["#789A88","#618271","#4B6958","#385343"]},"accent_color":"#375244","header_tint":"#375244","overlay_tint":"#2A3D2F","write_bar_tint":"#375244"},"dark":{"bubble_gradient":{"angle":135,"colors":["#619589","#508276","#3E6E63","#2E594F"]},"accent_color":"#68A091","header_tint":"#68A091","overlay_tint":"#101C1C","write_bar_tint":"#68A091"},"is_hidden":true},{"id":"lego_sky","sort":0,"light":{"bubble_gradient":{"angle":135,"colors":["#91A4BA","#7489A1","#576E88","#3D536D"]},"accent_color":"#4C7AB7","header_tint":"#4C7AB7","overlay_tint":"#5B7496","write_bar_tint":"#4C7AB7"},"dark":{"bubble_gradient":{"angle":135,"colors":["#7097C4","#5D84B1","#4B709C","#375881"]},"accent_color":"#79A3D1","header_tint":"#79A3D1","overlay_tint":"#293F66","write_bar_tint":"#79A3D1"},"is_hidden":false},{"id":"lego_inferno","sort":0,"light":{"bubble_gradient":{"angle":135,"colors":["#E64C4F","#D03235","#B92527","#9A181A"]},"accent_color":"#E13D3A","header_tint":"#E13D3A","overlay_tint":"#2A0804","write_bar_tint":"#E13D3A"},"dark":{"bubble_gradient":{"angle":135,"colors":["#381518","#2E1215","#260E10","#1C0A0C"]},"accent_color":"#971F16","header_tint":"#971F16","overlay_tint":"#12060B","write_bar_tint":"#971F16"},"is_hidden":false},{"id":"lego_desert","sort":0,"light":{"bubble_gradient":{"angle":135,"colors":["#E5BD62","#CCA044","#A57929","#79571D"]},"accent_color":"#C17837","header_tint":"#C17837","overlay_tint":"#885B32","write_bar_tint":"#C17837"},"dark":{"bubble_gradient":{"angle":135,"colors":["#5D5F78","#494B5E","#353745","#22232C"]},"accent_color":"#70667F","header_tint":"#70667F","overlay_tint":"#22232C","write_bar_tint":"#70667F"},"is_hidden":false},{"id":"mable","sort":0,"light":{"bubble_gradient":{"angle":135,"colors":["#D9F4FF","#D9F5FF"]},"accent_color":"#71AAEB","header_tint":"#71AAEB","overlay_tint":"","write_bar_tint":"#71AAEB"},"dark":{"bubble_gradient":{"angle":135,"colors":["#4772A6","#4772A7"]},"accent_color":"#5965B3","header_tint":"#5965B3","overlay_tint":"","write_bar_tint":"#5965B3"},"is_hidden":true},{"id":"lego_flowers","sort":0,"light":{"bubble_gradient":{"angle":135,"colors":["#EBA9B3","#D17B88","#B86773","#9C525D"]},"accent_color":"#C95667","header_tint":"#C95667","overlay_tint":"#B35966","write_bar_tint":"#C95667"},"dark":{"bubble_gradient":{"angle":135,"colors":["#CB7D96","#B56983","#9C556F","#7D4057"]},"accent_color":"#D1849D","header_tint":"#D1849D","overlay_tint":"#6B4155","write_bar_tint":"#D1849D"},"is_hidden":false},{"id":"lego_box","sort":0,"light":{"bubble_gradient":{"angle":135,"colors":["#C58E65","#AB734D","#8A5735","#68401F"]},"accent_color":"#815433","header_tint":"#815433","overlay_tint":"#613C21","write_bar_tint":"#815433"},"dark":{"bubble_gradient":{"angle":135,"colors":["#C17E49","#A96A3A","#8F552C","#70401F"]},"accent_color":"#CE8950","header_tint":"#CE8950","overlay_tint":"#321D10","write_bar_tint":"#CE8950"},"is_hidden":true},{"id":"lego_game","sort":0,"light":{"bubble_gradient":{"angle":135,"colors":["#79B59D","#619E85","#4B816C","#376452"]},"accent_color":"#3C735E","header_tint":"#3C735E","overlay_tint":"#455360","write_bar_tint":"#3C735E"},"dark":{"bubble_gradient":{"angle":135,"colors":["#7A86BE","#6875AD","#56639A","#424F80"]},"accent_color":"#8390C8","header_tint":"#8390C8","overlay_tint":"#090621","write_bar_tint":"#8390C8"},"is_hidden":false},{"id":"lego_carpet","sort":0,"light":{"bubble_gradient":{"angle":135,"colors":["#E5BD62","#CCA044","#A57929","#79571D"]},"accent_color":"#C99936","header_tint":"#C99936","overlay_tint":"#562017","write_bar_tint":"#C99936"},"dark":{"bubble_gradient":{"angle":135,"colors":["#E0B755","#C49334","#976C21","#684717"]},"accent_color":"#D6AB4A","header_tint":"#D6AB4A","overlay_tint":"#210C0B","write_bar_tint":"#D6AB4A"},"is_hidden":true},{"id":"lego_mountains","sort":0,"light":{"bubble_gradient":{"angle":135,"colors":["#625E85","#48456A","#333151","#25233A"]},"accent_color":"#5E57A8","header_tint":"#5E57A8","overlay_tint":"#3D3B60","write_bar_tint":"#5E57A8"},"dark":{"bubble_gradient":{"angle":135,"colors":["#625E85","#48456A","#333151","#25233A"]},"accent_color":"#525B93","header_tint":"#525B93","overlay_tint":"#1B1D2B","write_bar_tint":"#525B93"},"is_hidden":false},{"id":"lego_zinger","sort":0,"light":{"bubble_gradient":{"angle":135,"colors":["#91A4BA","#7489A1","#576E88","#3D536D"]},"accent_color":"#71849A","header_tint":"#71849A","overlay_tint":"#626F8A","write_bar_tint":"#71849A"},"dark":{"bubble_gradient":{"angle":135,"colors":["#7097C4","#5D84B1","#4B709C","#375881"]},"accent_color":"#79A3D1","header_tint":"#79A3D1","overlay_tint":"#0C182C","write_bar_tint":"#79A3D1"},"is_hidden":true},{"id":"lego_sakura","sort":0,"light":{"bubble_gradient":{"angle":135,"colors":["#EBA9B3","#D17B88","#B86773","#9C525D"]},"accent_color":"#E299A3","header_tint":"#E299A3","overlay_tint":"#90797D","write_bar_tint":"#E299A3"},"dark":{"bubble_gradient":{"angle":135,"colors":["#625E85","#48456A","#333151","#25233A"]},"accent_color":"#4F4096","header_tint":"#4F4096","overlay_tint":"#2C2B3D","write_bar_tint":"#4F4096"},"is_hidden":false},{"id":"lego_clouds","sort":0,"light":{"bubble_gradient":{"angle":135,"colors":["#83D0F1","#5BB6DF","#368FC1","#276F9D"]},"accent_color":"#3E9CCC","header_tint":"#3E9CCC","overlay_tint":"#4A93CD","write_bar_tint":"#3E9CCC"},"dark":{"bubble_gradient":{"angle":135,"colors":["#B981DC","#9F6FCC","#865ABA","#684093"]},"accent_color":"#C08BE5","header_tint":"#C08BE5","overlay_tint":"#26107E","write_bar_tint":"#C08BE5"},"is_hidden":true},{"id":"lego_cats","sort":0,"light":{"bubble_gradient":{"angle":135,"colors":["#B08B9E","#947488","#765A6C","#584153"]},"accent_color":"#795F6C","header_tint":"#795F6C","overlay_tint":"#55404E","write_bar_tint":"#795F6C"},"dark":{"bubble_gradient":{"angle":135,"colors":["#9D6E91","#875D7D","#714A69","#593750"]},"accent_color":"#A6729A","header_tint":"#A6729A","overlay_tint":"#2C273B","write_bar_tint":"#A6729A"},"is_hidden":true}],"backgrounds":[{"id":"lego_native","sort":0,"light":{"type":"raster","raster":{"url":"https://elorucov.github.io/laney/v2/backgrounds/lego_native_light.png","width":1800.0,"height":3600.0}},"dark":{"type":"raster","raster":{"url":"https://elorucov.github.io/laney/v2/backgrounds/lego_native_dark.png","width":1800.0,"height":3600.0}},"is_hidden":false},{"id":"lego_forest","sort":0,"light":{"type":"raster","raster":{"url":"https://elorucov.github.io/laney/v2/backgrounds/lego_forest_light.jpg","width":1800.0,"height":3600.0}},"dark":{"type":"raster","raster":{"url":"https://elorucov.github.io/laney/v2/backgrounds/lego_forest_dark.jpg","width":1800.0,"height":3600.0}},"is_hidden":true},{"id":"lego_sky","sort":0,"light":{"type":"raster","raster":{"url":"https://elorucov.github.io/laney/v2/backgrounds/lego_sky_light.png","width":1800.0,"height":3600.0}},"dark":{"type":"raster","raster":{"url":"https://elorucov.github.io/laney/v2/backgrounds/lego_sky_dark.png","width":1800.0,"height":3600.0}},"is_hidden":false},{"id":"lego_inferno","sort":0,"light":{"type":"raster","raster":{"url":"https://elorucov.github.io/laney/v2/backgrounds/lego_inferno_light.png","width":1800.0,"height":3600.0}},"dark":{"type":"raster","raster":{"url":"https://elorucov.github.io/laney/v2/backgrounds/lego_inferno_dark.png","width":1800.0,"height":3600.0}},"is_hidden":false},{"id":"lego_desert","sort":0,"light":{"type":"raster","raster":{"url":"https://elorucov.github.io/laney/v2/backgrounds/lego_desert_light.png","width":1800.0,"height":3600.0}},"dark":{"type":"raster","raster":{"url":"https://elorucov.github.io/laney/v2/backgrounds/lego_desert_dark.png","width":1800.0,"height":3600.0}},"is_hidden":false},{"id":"mable","sort":0,"light":{"type":"vector","vector":{"svg":{"opacity":1.0,"url":"https://elorucov.github.io/laney/v2/backgrounds/mable_light.svg","width":250.0,"height":250.0},"color_ellipses":[{"x":0.6927080154418945,"y":0.13769499957561493,"color":"#1A5683F8","radius_x":0.3663190007209778,"radius_y":0.24511699378490448},{"x":0.13368099927902222,"y":0.8607419729232788,"color":"#1AA756F8","radius_x":0.3663190007209778,"radius_y":0.24511699378490448}],"gradient":{"angle":105,"colors":["#87ADEF","#A0D4ED"]},"blur":{"color":"#FFFFFF","opacity":0.10000000149011612,"radius":130.0}}},"dark":{"type":"vector","vector":{"svg":{"opacity":1.0,"url":"https://elorucov.github.io/laney/v2/backgrounds/mable_dark.svg","width":250.0,"height":250.0},"color_ellipses":[{"x":0.8472219705581665,"y":0.1171879991889,"color":"#995683F8","radius_x":0.3472220003604889,"radius_y":0.1953130066394806},{"x":0.1527779996395111,"y":0.921875,"color":"#66A756F8","radius_x":0.3472220003604889,"radius_y":0.1953130066394806}],"gradient":{"angle":105,"colors":["#221574","#0D5578"]},"blur":{"color":"#000000","opacity":0.10000000149011612,"radius":130.0}}},"is_hidden":true},{"id":"lego_flowers","sort":0,"light":{"type":"raster","raster":{"url":"https://elorucov.github.io/laney/v2/backgrounds/lego_flowers_light.png","width":1800.0,"height":3600.0}},"dark":{"type":"raster","raster":{"url":"https://elorucov.github.io/laney/v2/backgrounds/lego_flowers_dark.png","width":1800.0,"height":3600.0}},"is_hidden":false},{"id":"lego_box","sort":0,"light":{"type":"raster","raster":{"url":"https://elorucov.github.io/laney/v2/backgrounds/lego_box_light.jpg","width":1800.0,"height":3600.0}},"dark":{"type":"raster","raster":{"url":"https://elorucov.github.io/laney/v2/backgrounds/lego_box_dark.jpg","width":1800.0,"height":3600.0}},"is_hidden":true},{"id":"lego_game","sort":0,"light":{"type":"raster","raster":{"url":"https://elorucov.github.io/laney/v2/backgrounds/lego_game_light.png","width":1800.0,"height":3600.0}},"dark":{"type":"raster","raster":{"url":"https://elorucov.github.io/laney/v2/backgrounds/lego_game_dark.png","width":1800.0,"height":3600.0}},"is_hidden":false},{"id":"lego_carpet","sort":0,"light":{"type":"raster","raster":{"url":"https://elorucov.github.io/laney/v2/backgrounds/lego_carpet_light.jpg","width":1800.0,"height":3600.0}},"dark":{"type":"raster","raster":{"url":"https://elorucov.github.io/laney/v2/backgrounds/lego_carpet_dark.jpg","width":1800.0,"height":3600.0}},"is_hidden":true},{"id":"lego_mountains","sort":0,"light":{"type":"raster","raster":{"url":"https://elorucov.github.io/laney/v2/backgrounds/lego_mountains_light.png","width":1800.0,"height":3600.0}},"dark":{"type":"raster","raster":{"url":"https://elorucov.github.io/laney/v2/backgrounds/lego_mountains_dark.png","width":1800.0,"height":3600.0}},"is_hidden":false},{"id":"lego_zinger","sort":0,"light":{"type":"raster","raster":{"url":"https://elorucov.github.io/laney/v2/backgrounds/lego_zinger_light.jpg","width":1800.0,"height":3600.0}},"dark":{"type":"raster","raster":{"url":"https://elorucov.github.io/laney/v2/backgrounds/lego_zinger_dark.jpg","width":1800.0,"height":3600.0}},"is_hidden":true},{"id":"lego_sakura","sort":0,"light":{"type":"raster","raster":{"url":"https://elorucov.github.io/laney/v2/backgrounds/lego_sakura_light.png","width":1800.0,"height":3600.0}},"dark":{"type":"raster","raster":{"url":"https://elorucov.github.io/laney/v2/backgrounds/lego_sakura_dark.png","width":1800.0,"height":3600.0}},"is_hidden":false},{"id":"lego_clouds","sort":0,"light":{"type":"raster","raster":{"url":"https://elorucov.github.io/laney/v2/backgrounds/lego_clouds_light.jpg","width":1800.0,"height":3600.0}},"dark":{"type":"raster","raster":{"url":"https://elorucov.github.io/laney/v2/backgrounds/lego_clouds_dark.jpg","width":1800.0,"height":3600.0}},"is_hidden":true},{"id":"lego_cats","sort":0,"light":{"type":"raster","raster":{"url":"https://elorucov.github.io/laney/v2/backgrounds/lego_cats_light.jpg","width":1800.0,"height":3600.0}},"dark":{"type":"raster","raster":{"url":"https://elorucov.github.io/laney/v2/backgrounds/lego_cats_dark.jpg","width":1800.0,"height":3600.0}},"is_hidden":true}],"styles":[{"id":"lego_native","sort":3013,"appearance_id":"lego_native","background_id":"lego_native","is_hidden":false},{"id":"lego_forest","sort":3004,"appearance_id":"lego_forest","background_id":"lego_forest","is_hidden":false},{"id":"lego_sky","sort":3000,"appearance_id":"lego_sky","background_id":"lego_sky","is_hidden":false},{"id":"lego_inferno","sort":3010,"appearance_id":"lego_inferno","background_id":"lego_inferno","is_hidden":false},{"id":"lego_desert","sort":3006,"appearance_id":"lego_desert","background_id":"lego_desert","is_hidden":false},{"id":"mable","sort":0,"appearance_id":"mable","background_id":"mable","is_hidden":false},{"id":"lego_flowers","sort":3007,"appearance_id":"lego_flowers","background_id":"lego_flowers","is_hidden":false},{"id":"lego_box","sort":3012,"appearance_id":"lego_box","background_id":"lego_box","is_hidden":false},{"id":"lego_game","sort":3009,"appearance_id":"lego_game","background_id":"lego_game","is_hidden":false},{"id":"lego_carpet","sort":3008,"appearance_id":"lego_carpet","background_id":"lego_carpet","is_hidden":false},{"id":"lego_mountains","sort":3003,"appearance_id":"lego_mountains","background_id":"lego_mountains","is_hidden":false},{"id":"lego_zinger","sort":3001,"appearance_id":"lego_zinger","background_id":"lego_zinger","is_hidden":false},{"id":"lego_sakura","sort":3011,"appearance_id":"lego_sakura","background_id":"lego_sakura","is_hidden":false},{"id":"lego_clouds","sort":3002,"appearance_id":"lego_clouds","background_id":"lego_clouds","is_hidden":false},{"id":"lego_cats","sort":3005,"appearance_id":"lego_cats","background_id":"lego_cats","is_hidden":false}],"creation_timestamp":1796553119,"names":{"en":[{"id":"lego_sky","value":"Sky"},{"id":"crimson","value":"Red"},{"id":"midnight","value":"Dark blue"},{"id":"vk_birthday_2026","value":"ВКонтакте 20"},{"id":"craft_toy","value":"Wrapping paper"},{"id":"ice_rink","value":"Ice rink"},{"id":"lego_box","value":"Box"},{"id":"1_september","value":"Knowledge Day"},{"id":"november_4","value":"Unity"},{"id":"balls","value":"Christmas ornaments"},{"id":"frost","value":"Icy"},{"id":"lego_zinger","value":"Zinger"},{"id":"unicorn","value":"Soft"},{"id":"lofi","value":"Lo-fi"},{"id":"disco","value":"Disco"},{"id":"twilight","value":"Twilight"},{"id":"lego_flowers","value":"Flowers"},{"id":"may_9","value":"9 Мая"},{"id":"valentine","value":"Romance"},{"id":"lego_field","value":"Field"},{"id":"warm_valentine","value":"Valentine's"},{"id":"warming","value":"Winter comfort"},{"id":"lego_bridge","value":"Bridge"},{"id":"halloween_orange","value":"Pumpkin"},{"id":"lego_auf","value":"Awoo"},{"id":"womens_day","value":"Spring"},{"id":"vk17","value":"Festive"},{"id":"mable","value":"Default"},{"id":"retrowave","value":"Retrowave"},{"id":"lego_puppy","value":"Puppy"},{"id":"love_game","value":"Attraction"},{"id":"lego_main","value":"Sky"},{"id":"on_rest","value":"On vacation"},{"id":"emerald","value":"Green"},{"id":"april_12","value":"Космос"},{"id":"lego_black","value":"Black"},{"id":"lego_pixelart","value":"Pixels"},{"id":"candy","value":"Pink"},{"id":"to_stars","value":"To the stars"},{"id":"sberkot","value":"SberCat"},{"id":"halloween_violet","value":"Mystical"},{"id":"lego_carpet","value":"Carpet"},{"id":"lagoon","value":"Light blue"},{"id":"new_year","value":"New Year"},{"id":"gamer","value":"Gaming"},{"id":"lego_inferno","value":"Inferno"},{"id":"1_june","value":"Kids"},{"id":"feast","value":"Feast"},{"id":"lego_clouds","value":"Clouds"},{"id":"lego_mountains","value":"Mountains"},{"id":"lego_cats","value":"Cats"},{"id":"sunset","value":"Orange"},{"id":"lego_sakura","value":"Sakura"},{"id":"lego_game","value":"Game"},{"id":"lego_forest","value":"Forest"},{"id":"lego_city","value":"City"},{"id":"gifts","value":"Gifts"},{"id":"lego_native","value":"Homely"},{"id":"lego_desert","value":"Desert"},{"id":"marine","value":"Marine"}],"ru":[{"id":"lego_sky","value":"Небо"},{"id":"frost","value":"Ледяное"},{"id":"candy","value":"Розовое"},{"id":"lego_clouds","value":"Облака"},{"id":"november_4","value":"Единство"},{"id":"craft_toy","value":"Упаковка"},{"id":"mable","value":"Стандартное"},{"id":"retrowave","value":"Ретровейв"},{"id":"lego_mountains","value":"Горы"},{"id":"1_september","value":"День знаний"},{"id":"valentine","value":"Романтичное"},{"id":"lego_field","value":"Поле"},{"id":"lego_zinger","value":"Зингер"},{"id":"lego_inferno","value":"Инферно"},{"id":"gifts","value":"Подарки"},{"id":"gamer","value":"Геймерское"},{"id":"may_9","value":"9 Мая"},{"id":"sunset","value":"Оранжевое"},{"id":"lego_forest","value":"Лес"},{"id":"crimson","value":"Красное"},{"id":"lego_game","value":"Игра"},{"id":"marine","value":"Морское"},{"id":"halloween_orange","value":"Тыквенное"},{"id":"vk17","value":"Праздничное"},{"id":"on_rest","value":"На отдыхе"},{"id":"midnight","value":"Синее"},{"id":"to_stars","value":"К звёздам"},{"id":"disco","value":"Диско"},{"id":"lego_main","value":"Горы"},{"id":"unicorn","value":"Нежное"},{"id":"warm_valentine","value":"Амурное"},{"id":"twilight","value":"Сумерки"},{"id":"warming","value":"Зимний уют"},{"id":"lego_bridge","value":"Мост"},{"id":"1_june","value":"Детский"},{"id":"halloween_violet","value":"Мистическое"},{"id":"lego_cats","value":"Котики"},{"id":"lego_auf","value":"Ауф"},{"id":"lego_flowers","value":"Цветы"},{"id":"vk_birthday_2026","value":"ВКонтакте 20"},{"id":"lego_desert","value":"Пустыня"},{"id":"emerald","value":"Зелёное"},{"id":"lego_native","value":"Родное"},{"id":"sberkot","value":"СберКот"},{"id":"ice_rink","value":"На катке"},{"id":"lego_box","value":"Коробка"},{"id":"april_12","value":"Космос"},{"id":"love_game","value":"Притяжение"},{"id":"lego_sakura","value":"Сакура"},{"id":"lofi","value":"Лоу-фай"},{"id":"lego_black","value":"Чёрный"},{"id":"new_year","value":"Новогоднее"},{"id":"feast","value":"Фуршет"},{"id":"lego_puppy","value":"Щенок"},{"id":"lego_carpet","value":"Ковёр"},{"id":"lego_pixelart","value":"Пиксели"},{"id":"balls","value":"Шары на ёлке"},{"id":"lagoon","value":"Голубое"},{"id":"womens_day","value":"Весеннее"},{"id":"lego_city","value":"Город"}],"uk":[{"id":"april_12","value":"Космос"},{"id":"new_year","value":"Новорічне"},{"id":"ice_rink","value":"На ковзанці"},{"id":"twilight","value":"Сутінки"},{"id":"lego_puppy","value":"Цуценя"},{"id":"lego_city","value":"Місто"},{"id":"crimson","value":"Червоне"},{"id":"vk17","value":"Святкове"},{"id":"lego_auf","value":"Ауф"},{"id":"vk_birthday_2026","value":"ВКонтакте 20"},{"id":"lego_bridge","value":"Міст"},{"id":"lego_carpet","value":"Килим"},{"id":"midnight","value":"Синє"},{"id":"lofi","value":"Лоу-фай"},{"id":"lego_pixelart","value":"Пікселі"},{"id":"lego_zinger","value":"Зінгер"},{"id":"halloween_orange","value":"Гарбузове"},{"id":"disco","value":"Диско"},{"id":"warming","value":"Зимовий затишок"},{"id":"lego_native","value":"Рідне"},{"id":"gamer","value":"Геймерське"},{"id":"lego_flowers","value":"Квіти"},{"id":"november_4","value":"Єдність"},{"id":"lego_mountains","value":"Гори"},{"id":"on_rest","value":"На відпочинку"},{"id":"halloween_violet","value":"Містичне"},{"id":"lego_cats","value":"Котики"},{"id":"lego_game","value":"Гра"},{"id":"lego_forest","value":"Ліс"},{"id":"lego_inferno","value":"Інферно"},{"id":"lego_sakura","value":"Сакура"},{"id":"unicorn","value":"Ніжне"},{"id":"feast","value":"Фуршет"},{"id":"to_stars","value":"До зірок"},{"id":"retrowave","value":"Ретровейв"},{"id":"marine","value":"Морське"},{"id":"sberkot","value":"СберКіт"},{"id":"lego_desert","value":"Пустеля"},{"id":"candy","value":"Рожеве"},{"id":"lego_clouds","value":"Хмари"},{"id":"lego_sky","value":"Небо"},{"id":"gifts","value":"Подарунки"},{"id":"1_september","value":"День знань"},{"id":"1_june","value":"Дитячий"},{"id":"sunset","value":"Помаранчеве"},{"id":"may_9","value":"9 Мая"},{"id":"womens_day","value":"Весняне"},{"id":"mable","value":"Стандартне"},{"id":"emerald","value":"Зелене"},{"id":"love_game","value":"Тяжіння"},{"id":"lego_field","value":"Поле"},{"id":"lego_black","value":"Чорний"},{"id":"valentine","value":"Романтичне"},{"id":"craft_toy","value":"Упаковка"},{"id":"balls","value":"Кульки на ялинці"},{"id":"lego_main","value":"Небо"},{"id":"lego_box","value":"Коробка"},{"id":"frost","value":"Крижане"},{"id":"lagoon","value":"Блакитне"},{"id":"warm_valentine","value":"Амурне"}]}}
+{
+  "appearances": [
+    {
+      "id": "lego_native",
+      "sort": 0,
+      "light": {
+        "bubble_gradient": {
+          "angle": 135,
+          "colors": [
+            "#AF91BA",
+            "#9574A1",
+            "#7B5788",
+            "#603D6D"
+          ]
+        },
+        "accent_color": "#A655C3",
+        "header_tint": "#A655C3",
+        "overlay_tint": "#645669",
+        "write_bar_tint": "#A655C3"
+      },
+      "dark": {
+        "bubble_gradient": {
+          "angle": 135,
+          "colors": [
+            "#6C96B2",
+            "#5A829E",
+            "#486F8A",
+            "#365A73"
+          ]
+        },
+        "accent_color": "#74A0BC",
+        "header_tint": "#74A0BC",
+        "overlay_tint": "#101A25",
+        "write_bar_tint": "#74A0BC"
+      },
+      "is_hidden": false
+    },
+    {
+      "id": "lego_forest",
+      "sort": 0,
+      "light": {
+        "bubble_gradient": {
+          "angle": 135,
+          "colors": [
+            "#789A88",
+            "#618271",
+            "#4B6958",
+            "#385343"
+          ]
+        },
+        "accent_color": "#375244",
+        "header_tint": "#375244",
+        "overlay_tint": "#2A3D2F",
+        "write_bar_tint": "#375244"
+      },
+      "dark": {
+        "bubble_gradient": {
+          "angle": 135,
+          "colors": [
+            "#619589",
+            "#508276",
+            "#3E6E63",
+            "#2E594F"
+          ]
+        },
+        "accent_color": "#68A091",
+        "header_tint": "#68A091",
+        "overlay_tint": "#101C1C",
+        "write_bar_tint": "#68A091"
+      },
+      "is_hidden": true
+    },
+    {
+      "id": "lego_sky",
+      "sort": 0,
+      "light": {
+        "bubble_gradient": {
+          "angle": 135,
+          "colors": [
+            "#91A4BA",
+            "#7489A1",
+            "#576E88",
+            "#3D536D"
+          ]
+        },
+        "accent_color": "#4C7AB7",
+        "header_tint": "#4C7AB7",
+        "overlay_tint": "#5B7496",
+        "write_bar_tint": "#4C7AB7"
+      },
+      "dark": {
+        "bubble_gradient": {
+          "angle": 135,
+          "colors": [
+            "#7097C4",
+            "#5D84B1",
+            "#4B709C",
+            "#375881"
+          ]
+        },
+        "accent_color": "#79A3D1",
+        "header_tint": "#79A3D1",
+        "overlay_tint": "#293F66",
+        "write_bar_tint": "#79A3D1"
+      },
+      "is_hidden": false
+    },
+    {
+      "id": "lego_inferno",
+      "sort": 0,
+      "light": {
+        "bubble_gradient": {
+          "angle": 135,
+          "colors": [
+            "#E64C4F",
+            "#D03235",
+            "#B92527",
+            "#9A181A"
+          ]
+        },
+        "accent_color": "#E13D3A",
+        "header_tint": "#E13D3A",
+        "overlay_tint": "#2A0804",
+        "write_bar_tint": "#E13D3A"
+      },
+      "dark": {
+        "bubble_gradient": {
+          "angle": 135,
+          "colors": [
+            "#381518",
+            "#2E1215",
+            "#260E10",
+            "#1C0A0C"
+          ]
+        },
+        "accent_color": "#971F16",
+        "header_tint": "#971F16",
+        "overlay_tint": "#12060B",
+        "write_bar_tint": "#971F16"
+      },
+      "is_hidden": false
+    },
+    {
+      "id": "lego_desert",
+      "sort": 0,
+      "light": {
+        "bubble_gradient": {
+          "angle": 135,
+          "colors": [
+            "#E5BD62",
+            "#CCA044",
+            "#A57929",
+            "#79571D"
+          ]
+        },
+        "accent_color": "#C17837",
+        "header_tint": "#C17837",
+        "overlay_tint": "#885B32",
+        "write_bar_tint": "#C17837"
+      },
+      "dark": {
+        "bubble_gradient": {
+          "angle": 135,
+          "colors": [
+            "#5D5F78",
+            "#494B5E",
+            "#353745",
+            "#22232C"
+          ]
+        },
+        "accent_color": "#70667F",
+        "header_tint": "#70667F",
+        "overlay_tint": "#22232C",
+        "write_bar_tint": "#70667F"
+      },
+      "is_hidden": false
+    },
+    {
+      "id": "lego_flowers",
+      "sort": 0,
+      "light": {
+        "bubble_gradient": {
+          "angle": 135,
+          "colors": [
+            "#EBA9B3",
+            "#D17B88",
+            "#B86773",
+            "#9C525D"
+          ]
+        },
+        "accent_color": "#C95667",
+        "header_tint": "#C95667",
+        "overlay_tint": "#B35966",
+        "write_bar_tint": "#C95667"
+      },
+      "dark": {
+        "bubble_gradient": {
+          "angle": 135,
+          "colors": [
+            "#CB7D96",
+            "#B56983",
+            "#9C556F",
+            "#7D4057"
+          ]
+        },
+        "accent_color": "#D1849D",
+        "header_tint": "#D1849D",
+        "overlay_tint": "#6B4155",
+        "write_bar_tint": "#D1849D"
+      },
+      "is_hidden": false
+    },
+    {
+      "id": "lego_box",
+      "sort": 0,
+      "light": {
+        "bubble_gradient": {
+          "angle": 135,
+          "colors": [
+            "#C58E65",
+            "#AB734D",
+            "#8A5735",
+            "#68401F"
+          ]
+        },
+        "accent_color": "#815433",
+        "header_tint": "#815433",
+        "overlay_tint": "#613C21",
+        "write_bar_tint": "#815433"
+      },
+      "dark": {
+        "bubble_gradient": {
+          "angle": 135,
+          "colors": [
+            "#C17E49",
+            "#A96A3A",
+            "#8F552C",
+            "#70401F"
+          ]
+        },
+        "accent_color": "#CE8950",
+        "header_tint": "#CE8950",
+        "overlay_tint": "#321D10",
+        "write_bar_tint": "#CE8950"
+      },
+      "is_hidden": true
+    },
+    {
+      "id": "lego_game",
+      "sort": 0,
+      "light": {
+        "bubble_gradient": {
+          "angle": 135,
+          "colors": [
+            "#79B59D",
+            "#619E85",
+            "#4B816C",
+            "#376452"
+          ]
+        },
+        "accent_color": "#3C735E",
+        "header_tint": "#3C735E",
+        "overlay_tint": "#455360",
+        "write_bar_tint": "#3C735E"
+      },
+      "dark": {
+        "bubble_gradient": {
+          "angle": 135,
+          "colors": [
+            "#7A86BE",
+            "#6875AD",
+            "#56639A",
+            "#424F80"
+          ]
+        },
+        "accent_color": "#8390C8",
+        "header_tint": "#8390C8",
+        "overlay_tint": "#090621",
+        "write_bar_tint": "#8390C8"
+      },
+      "is_hidden": false
+    },
+    {
+      "id": "lego_carpet",
+      "sort": 0,
+      "light": {
+        "bubble_gradient": {
+          "angle": 135,
+          "colors": [
+            "#E5BD62",
+            "#CCA044",
+            "#A57929",
+            "#79571D"
+          ]
+        },
+        "accent_color": "#C99936",
+        "header_tint": "#C99936",
+        "overlay_tint": "#562017",
+        "write_bar_tint": "#C99936"
+      },
+      "dark": {
+        "bubble_gradient": {
+          "angle": 135,
+          "colors": [
+            "#E0B755",
+            "#C49334",
+            "#976C21",
+            "#684717"
+          ]
+        },
+        "accent_color": "#D6AB4A",
+        "header_tint": "#D6AB4A",
+        "overlay_tint": "#210C0B",
+        "write_bar_tint": "#D6AB4A"
+      },
+      "is_hidden": true
+    },
+    {
+      "id": "lego_mountains",
+      "sort": 0,
+      "light": {
+        "bubble_gradient": {
+          "angle": 135,
+          "colors": [
+            "#625E85",
+            "#48456A",
+            "#333151",
+            "#25233A"
+          ]
+        },
+        "accent_color": "#5E57A8",
+        "header_tint": "#5E57A8",
+        "overlay_tint": "#3D3B60",
+        "write_bar_tint": "#5E57A8"
+      },
+      "dark": {
+        "bubble_gradient": {
+          "angle": 135,
+          "colors": [
+            "#625E85",
+            "#48456A",
+            "#333151",
+            "#25233A"
+          ]
+        },
+        "accent_color": "#525B93",
+        "header_tint": "#525B93",
+        "overlay_tint": "#1B1D2B",
+        "write_bar_tint": "#525B93"
+      },
+      "is_hidden": false
+    },
+    {
+      "id": "lego_zinger",
+      "sort": 0,
+      "light": {
+        "bubble_gradient": {
+          "angle": 135,
+          "colors": [
+            "#91A4BA",
+            "#7489A1",
+            "#576E88",
+            "#3D536D"
+          ]
+        },
+        "accent_color": "#71849A",
+        "header_tint": "#71849A",
+        "overlay_tint": "#626F8A",
+        "write_bar_tint": "#71849A"
+      },
+      "dark": {
+        "bubble_gradient": {
+          "angle": 135,
+          "colors": [
+            "#7097C4",
+            "#5D84B1",
+            "#4B709C",
+            "#375881"
+          ]
+        },
+        "accent_color": "#79A3D1",
+        "header_tint": "#79A3D1",
+        "overlay_tint": "#0C182C",
+        "write_bar_tint": "#79A3D1"
+      },
+      "is_hidden": true
+    },
+    {
+      "id": "lego_sakura",
+      "sort": 0,
+      "light": {
+        "bubble_gradient": {
+          "angle": 135,
+          "colors": [
+            "#EBA9B3",
+            "#D17B88",
+            "#B86773",
+            "#9C525D"
+          ]
+        },
+        "accent_color": "#E299A3",
+        "header_tint": "#E299A3",
+        "overlay_tint": "#90797D",
+        "write_bar_tint": "#E299A3"
+      },
+      "dark": {
+        "bubble_gradient": {
+          "angle": 135,
+          "colors": [
+            "#625E85",
+            "#48456A",
+            "#333151",
+            "#25233A"
+          ]
+        },
+        "accent_color": "#4F4096",
+        "header_tint": "#4F4096",
+        "overlay_tint": "#2C2B3D",
+        "write_bar_tint": "#4F4096"
+      },
+      "is_hidden": false
+    },
+    {
+      "id": "lego_clouds",
+      "sort": 0,
+      "light": {
+        "bubble_gradient": {
+          "angle": 135,
+          "colors": [
+            "#83D0F1",
+            "#5BB6DF",
+            "#368FC1",
+            "#276F9D"
+          ]
+        },
+        "accent_color": "#3E9CCC",
+        "header_tint": "#3E9CCC",
+        "overlay_tint": "#4A93CD",
+        "write_bar_tint": "#3E9CCC"
+      },
+      "dark": {
+        "bubble_gradient": {
+          "angle": 135,
+          "colors": [
+            "#B981DC",
+            "#9F6FCC",
+            "#865ABA",
+            "#684093"
+          ]
+        },
+        "accent_color": "#C08BE5",
+        "header_tint": "#C08BE5",
+        "overlay_tint": "#26107E",
+        "write_bar_tint": "#C08BE5"
+      },
+      "is_hidden": true
+    },
+    {
+      "id": "lego_cats",
+      "sort": 0,
+      "light": {
+        "bubble_gradient": {
+          "angle": 135,
+          "colors": [
+            "#B08B9E",
+            "#947488",
+            "#765A6C",
+            "#584153"
+          ]
+        },
+        "accent_color": "#795F6C",
+        "header_tint": "#795F6C",
+        "overlay_tint": "#55404E",
+        "write_bar_tint": "#795F6C"
+      },
+      "dark": {
+        "bubble_gradient": {
+          "angle": 135,
+          "colors": [
+            "#9D6E91",
+            "#875D7D",
+            "#714A69",
+            "#593750"
+          ]
+        },
+        "accent_color": "#A6729A",
+        "header_tint": "#A6729A",
+        "overlay_tint": "#2C273B",
+        "write_bar_tint": "#A6729A"
+      },
+      "is_hidden": true
+    }
+  ],
+  "backgrounds": [
+    {
+      "id": "lego_native",
+      "sort": 0,
+      "light": {
+        "type": "raster",
+        "raster": {
+          "url": "https://elorucov.github.io/laney/v2/backgrounds/lego_native_light.png",
+          "width": 1800,
+          "height": 3600
+        }
+      },
+      "dark": {
+        "type": "raster",
+        "raster": {
+          "url": "https://elorucov.github.io/laney/v2/backgrounds/lego_native_dark.png",
+          "width": 1800,
+          "height": 3600
+        }
+      },
+      "is_hidden": false
+    },
+    {
+      "id": "lego_forest",
+      "sort": 0,
+      "light": {
+        "type": "raster",
+        "raster": {
+          "url": "https://elorucov.github.io/laney/v2/backgrounds/lego_forest_light.jpg",
+          "width": 1800,
+          "height": 3600
+        }
+      },
+      "dark": {
+        "type": "raster",
+        "raster": {
+          "url": "https://elorucov.github.io/laney/v2/backgrounds/lego_forest_dark.jpg",
+          "width": 1800,
+          "height": 3600
+        }
+      },
+      "is_hidden": true
+    },
+    {
+      "id": "lego_sky",
+      "sort": 0,
+      "light": {
+        "type": "raster",
+        "raster": {
+          "url": "https://elorucov.github.io/laney/v2/backgrounds/lego_sky_light.png",
+          "width": 1800,
+          "height": 3600
+        }
+      },
+      "dark": {
+        "type": "raster",
+        "raster": {
+          "url": "https://elorucov.github.io/laney/v2/backgrounds/lego_sky_dark.png",
+          "width": 1800,
+          "height": 3600
+        }
+      },
+      "is_hidden": false
+    },
+    {
+      "id": "lego_inferno",
+      "sort": 0,
+      "light": {
+        "type": "raster",
+        "raster": {
+          "url": "https://elorucov.github.io/laney/v2/backgrounds/lego_inferno_light.png",
+          "width": 1800,
+          "height": 3600
+        }
+      },
+      "dark": {
+        "type": "raster",
+        "raster": {
+          "url": "https://elorucov.github.io/laney/v2/backgrounds/lego_inferno_dark.png",
+          "width": 1800,
+          "height": 3600
+        }
+      },
+      "is_hidden": false
+    },
+    {
+      "id": "lego_desert",
+      "sort": 0,
+      "light": {
+        "type": "raster",
+        "raster": {
+          "url": "https://elorucov.github.io/laney/v2/backgrounds/lego_desert_light.png",
+          "width": 1800,
+          "height": 3600
+        }
+      },
+      "dark": {
+        "type": "raster",
+        "raster": {
+          "url": "https://elorucov.github.io/laney/v2/backgrounds/lego_desert_dark.png",
+          "width": 1800,
+          "height": 3600
+        }
+      },
+      "is_hidden": false
+    },
+    {
+      "id": "lego_flowers",
+      "sort": 0,
+      "light": {
+        "type": "raster",
+        "raster": {
+          "url": "https://elorucov.github.io/laney/v2/backgrounds/lego_flowers_light.png",
+          "width": 1800,
+          "height": 3600
+        }
+      },
+      "dark": {
+        "type": "raster",
+        "raster": {
+          "url": "https://elorucov.github.io/laney/v2/backgrounds/lego_flowers_dark.png",
+          "width": 1800,
+          "height": 3600
+        }
+      },
+      "is_hidden": false
+    },
+    {
+      "id": "lego_box",
+      "sort": 0,
+      "light": {
+        "type": "raster",
+        "raster": {
+          "url": "https://elorucov.github.io/laney/v2/backgrounds/lego_box_light.jpg",
+          "width": 1800,
+          "height": 3600
+        }
+      },
+      "dark": {
+        "type": "raster",
+        "raster": {
+          "url": "https://elorucov.github.io/laney/v2/backgrounds/lego_box_dark.jpg",
+          "width": 1800,
+          "height": 3600
+        }
+      },
+      "is_hidden": true
+    },
+    {
+      "id": "lego_game",
+      "sort": 0,
+      "light": {
+        "type": "raster",
+        "raster": {
+          "url": "https://elorucov.github.io/laney/v2/backgrounds/lego_game_light.png",
+          "width": 1800,
+          "height": 3600
+        }
+      },
+      "dark": {
+        "type": "raster",
+        "raster": {
+          "url": "https://elorucov.github.io/laney/v2/backgrounds/lego_game_dark.png",
+          "width": 1800,
+          "height": 3600
+        }
+      },
+      "is_hidden": false
+    },
+    {
+      "id": "lego_carpet",
+      "sort": 0,
+      "light": {
+        "type": "raster",
+        "raster": {
+          "url": "https://elorucov.github.io/laney/v2/backgrounds/lego_carpet_light.jpg",
+          "width": 1800,
+          "height": 3600
+        }
+      },
+      "dark": {
+        "type": "raster",
+        "raster": {
+          "url": "https://elorucov.github.io/laney/v2/backgrounds/lego_carpet_dark.jpg",
+          "width": 1800,
+          "height": 3600
+        }
+      },
+      "is_hidden": true
+    },
+    {
+      "id": "lego_mountains",
+      "sort": 0,
+      "light": {
+        "type": "raster",
+        "raster": {
+          "url": "https://elorucov.github.io/laney/v2/backgrounds/lego_mountains_light.png",
+          "width": 1800,
+          "height": 3600
+        }
+      },
+      "dark": {
+        "type": "raster",
+        "raster": {
+          "url": "https://elorucov.github.io/laney/v2/backgrounds/lego_mountains_dark.png",
+          "width": 1800,
+          "height": 3600
+        }
+      },
+      "is_hidden": false
+    },
+    {
+      "id": "lego_zinger",
+      "sort": 0,
+      "light": {
+        "type": "raster",
+        "raster": {
+          "url": "https://elorucov.github.io/laney/v2/backgrounds/lego_zinger_light.jpg",
+          "width": 1800,
+          "height": 3600
+        }
+      },
+      "dark": {
+        "type": "raster",
+        "raster": {
+          "url": "https://elorucov.github.io/laney/v2/backgrounds/lego_zinger_dark.jpg",
+          "width": 1800,
+          "height": 3600
+        }
+      },
+      "is_hidden": true
+    },
+    {
+      "id": "lego_sakura",
+      "sort": 0,
+      "light": {
+        "type": "raster",
+        "raster": {
+          "url": "https://elorucov.github.io/laney/v2/backgrounds/lego_sakura_light.png",
+          "width": 1800,
+          "height": 3600
+        }
+      },
+      "dark": {
+        "type": "raster",
+        "raster": {
+          "url": "https://elorucov.github.io/laney/v2/backgrounds/lego_sakura_dark.png",
+          "width": 1800,
+          "height": 3600
+        }
+      },
+      "is_hidden": false
+    },
+    {
+      "id": "lego_clouds",
+      "sort": 0,
+      "light": {
+        "type": "raster",
+        "raster": {
+          "url": "https://elorucov.github.io/laney/v2/backgrounds/lego_clouds_light.jpg",
+          "width": 1800,
+          "height": 3600
+        }
+      },
+      "dark": {
+        "type": "raster",
+        "raster": {
+          "url": "https://elorucov.github.io/laney/v2/backgrounds/lego_clouds_dark.jpg",
+          "width": 1800,
+          "height": 3600
+        }
+      },
+      "is_hidden": true
+    },
+    {
+      "id": "lego_cats",
+      "sort": 0,
+      "light": {
+        "type": "raster",
+        "raster": {
+          "url": "https://elorucov.github.io/laney/v2/backgrounds/lego_cats_light.jpg",
+          "width": 1800,
+          "height": 3600
+        }
+      },
+      "dark": {
+        "type": "raster",
+        "raster": {
+          "url": "https://elorucov.github.io/laney/v2/backgrounds/lego_cats_dark.jpg",
+          "width": 1800,
+          "height": 3600
+        }
+      },
+      "is_hidden": true
+    }
+  ],
+  "styles": [
+    {
+      "id": "lego_native",
+      "sort": 3013,
+      "appearance_id": "lego_native",
+      "background_id": "lego_native",
+      "is_hidden": false
+    },
+    {
+      "id": "lego_forest",
+      "sort": 3004,
+      "appearance_id": "lego_forest",
+      "background_id": "lego_forest",
+      "is_hidden": false
+    },
+    {
+      "id": "lego_sky",
+      "sort": 3000,
+      "appearance_id": "lego_sky",
+      "background_id": "lego_sky",
+      "is_hidden": false
+    },
+    {
+      "id": "lego_inferno",
+      "sort": 3010,
+      "appearance_id": "lego_inferno",
+      "background_id": "lego_inferno",
+      "is_hidden": false
+    },
+    {
+      "id": "lego_desert",
+      "sort": 3006,
+      "appearance_id": "lego_desert",
+      "background_id": "lego_desert",
+      "is_hidden": false
+    },
+    {
+      "id": "lego_flowers",
+      "sort": 3007,
+      "appearance_id": "lego_flowers",
+      "background_id": "lego_flowers",
+      "is_hidden": false
+    },
+    {
+      "id": "lego_box",
+      "sort": 3012,
+      "appearance_id": "lego_box",
+      "background_id": "lego_box",
+      "is_hidden": false
+    },
+    {
+      "id": "lego_game",
+      "sort": 3009,
+      "appearance_id": "lego_game",
+      "background_id": "lego_game",
+      "is_hidden": false
+    },
+    {
+      "id": "lego_carpet",
+      "sort": 3008,
+      "appearance_id": "lego_carpet",
+      "background_id": "lego_carpet",
+      "is_hidden": false
+    },
+    {
+      "id": "lego_mountains",
+      "sort": 3003,
+      "appearance_id": "lego_mountains",
+      "background_id": "lego_mountains",
+      "is_hidden": false
+    },
+    {
+      "id": "lego_zinger",
+      "sort": 3001,
+      "appearance_id": "lego_zinger",
+      "background_id": "lego_zinger",
+      "is_hidden": false
+    },
+    {
+      "id": "lego_sakura",
+      "sort": 3011,
+      "appearance_id": "lego_sakura",
+      "background_id": "lego_sakura",
+      "is_hidden": false
+    },
+    {
+      "id": "lego_clouds",
+      "sort": 3002,
+      "appearance_id": "lego_clouds",
+      "background_id": "lego_clouds",
+      "is_hidden": false
+    },
+    {
+      "id": "lego_cats",
+      "sort": 3005,
+      "appearance_id": "lego_cats",
+      "background_id": "lego_cats",
+      "is_hidden": false
+    }
+  ],
+  "creation_timestamp": 1796553119,
+  "names": {
+    "en": [
+      {
+        "id": "lego_sky",
+        "value": "Sky"
+      },
+      {
+        "id": "crimson",
+        "value": "Red"
+      },
+      {
+        "id": "midnight",
+        "value": "Dark blue"
+      },
+      {
+        "id": "vk_birthday_2026",
+        "value": "ВКонтакте 20"
+      },
+      {
+        "id": "craft_toy",
+        "value": "Wrapping paper"
+      },
+      {
+        "id": "ice_rink",
+        "value": "Ice rink"
+      },
+      {
+        "id": "lego_box",
+        "value": "Box"
+      },
+      {
+        "id": "1_september",
+        "value": "Knowledge Day"
+      },
+      {
+        "id": "november_4",
+        "value": "Unity"
+      },
+      {
+        "id": "balls",
+        "value": "Christmas ornaments"
+      },
+      {
+        "id": "frost",
+        "value": "Icy"
+      },
+      {
+        "id": "lego_zinger",
+        "value": "Zinger"
+      },
+      {
+        "id": "unicorn",
+        "value": "Soft"
+      },
+      {
+        "id": "lofi",
+        "value": "Lo-fi"
+      },
+      {
+        "id": "disco",
+        "value": "Disco"
+      },
+      {
+        "id": "twilight",
+        "value": "Twilight"
+      },
+      {
+        "id": "lego_flowers",
+        "value": "Flowers"
+      },
+      {
+        "id": "may_9",
+        "value": "9 Мая"
+      },
+      {
+        "id": "valentine",
+        "value": "Romance"
+      },
+      {
+        "id": "lego_field",
+        "value": "Field"
+      },
+      {
+        "id": "warm_valentine",
+        "value": "Valentine's"
+      },
+      {
+        "id": "warming",
+        "value": "Winter comfort"
+      },
+      {
+        "id": "lego_bridge",
+        "value": "Bridge"
+      },
+      {
+        "id": "halloween_orange",
+        "value": "Pumpkin"
+      },
+      {
+        "id": "lego_auf",
+        "value": "Awoo"
+      },
+      {
+        "id": "womens_day",
+        "value": "Spring"
+      },
+      {
+        "id": "vk17",
+        "value": "Festive"
+      },
+      {
+        "id": "mable",
+        "value": "Default"
+      },
+      {
+        "id": "retrowave",
+        "value": "Retrowave"
+      },
+      {
+        "id": "lego_puppy",
+        "value": "Puppy"
+      },
+      {
+        "id": "love_game",
+        "value": "Attraction"
+      },
+      {
+        "id": "lego_main",
+        "value": "Sky"
+      },
+      {
+        "id": "on_rest",
+        "value": "On vacation"
+      },
+      {
+        "id": "emerald",
+        "value": "Green"
+      },
+      {
+        "id": "april_12",
+        "value": "Космос"
+      },
+      {
+        "id": "lego_black",
+        "value": "Black"
+      },
+      {
+        "id": "lego_pixelart",
+        "value": "Pixels"
+      },
+      {
+        "id": "candy",
+        "value": "Pink"
+      },
+      {
+        "id": "to_stars",
+        "value": "To the stars"
+      },
+      {
+        "id": "sberkot",
+        "value": "SberCat"
+      },
+      {
+        "id": "halloween_violet",
+        "value": "Mystical"
+      },
+      {
+        "id": "lego_carpet",
+        "value": "Carpet"
+      },
+      {
+        "id": "lagoon",
+        "value": "Light blue"
+      },
+      {
+        "id": "new_year",
+        "value": "New Year"
+      },
+      {
+        "id": "gamer",
+        "value": "Gaming"
+      },
+      {
+        "id": "lego_inferno",
+        "value": "Inferno"
+      },
+      {
+        "id": "1_june",
+        "value": "Kids"
+      },
+      {
+        "id": "feast",
+        "value": "Feast"
+      },
+      {
+        "id": "lego_clouds",
+        "value": "Clouds"
+      },
+      {
+        "id": "lego_mountains",
+        "value": "Mountains"
+      },
+      {
+        "id": "lego_cats",
+        "value": "Cats"
+      },
+      {
+        "id": "sunset",
+        "value": "Orange"
+      },
+      {
+        "id": "lego_sakura",
+        "value": "Sakura"
+      },
+      {
+        "id": "lego_game",
+        "value": "Game"
+      },
+      {
+        "id": "lego_forest",
+        "value": "Forest"
+      },
+      {
+        "id": "lego_city",
+        "value": "City"
+      },
+      {
+        "id": "gifts",
+        "value": "Gifts"
+      },
+      {
+        "id": "lego_native",
+        "value": "Homely"
+      },
+      {
+        "id": "lego_desert",
+        "value": "Desert"
+      },
+      {
+        "id": "marine",
+        "value": "Marine"
+      }
+    ],
+    "ru": [
+      {
+        "id": "lego_sky",
+        "value": "Небо"
+      },
+      {
+        "id": "frost",
+        "value": "Ледяное"
+      },
+      {
+        "id": "candy",
+        "value": "Розовое"
+      },
+      {
+        "id": "lego_clouds",
+        "value": "Облака"
+      },
+      {
+        "id": "november_4",
+        "value": "Единство"
+      },
+      {
+        "id": "craft_toy",
+        "value": "Упаковка"
+      },
+      {
+        "id": "mable",
+        "value": "Стандартное"
+      },
+      {
+        "id": "retrowave",
+        "value": "Ретровейв"
+      },
+      {
+        "id": "lego_mountains",
+        "value": "Горы"
+      },
+      {
+        "id": "1_september",
+        "value": "День знаний"
+      },
+      {
+        "id": "valentine",
+        "value": "Романтичное"
+      },
+      {
+        "id": "lego_field",
+        "value": "Поле"
+      },
+      {
+        "id": "lego_zinger",
+        "value": "Зингер"
+      },
+      {
+        "id": "lego_inferno",
+        "value": "Инферно"
+      },
+      {
+        "id": "gifts",
+        "value": "Подарки"
+      },
+      {
+        "id": "gamer",
+        "value": "Геймерское"
+      },
+      {
+        "id": "may_9",
+        "value": "9 Мая"
+      },
+      {
+        "id": "sunset",
+        "value": "Оранжевое"
+      },
+      {
+        "id": "lego_forest",
+        "value": "Лес"
+      },
+      {
+        "id": "crimson",
+        "value": "Красное"
+      },
+      {
+        "id": "lego_game",
+        "value": "Игра"
+      },
+      {
+        "id": "marine",
+        "value": "Морское"
+      },
+      {
+        "id": "halloween_orange",
+        "value": "Тыквенное"
+      },
+      {
+        "id": "vk17",
+        "value": "Праздничное"
+      },
+      {
+        "id": "on_rest",
+        "value": "На отдыхе"
+      },
+      {
+        "id": "midnight",
+        "value": "Синее"
+      },
+      {
+        "id": "to_stars",
+        "value": "К звёздам"
+      },
+      {
+        "id": "disco",
+        "value": "Диско"
+      },
+      {
+        "id": "lego_main",
+        "value": "Горы"
+      },
+      {
+        "id": "unicorn",
+        "value": "Нежное"
+      },
+      {
+        "id": "warm_valentine",
+        "value": "Амурное"
+      },
+      {
+        "id": "twilight",
+        "value": "Сумерки"
+      },
+      {
+        "id": "warming",
+        "value": "Зимний уют"
+      },
+      {
+        "id": "lego_bridge",
+        "value": "Мост"
+      },
+      {
+        "id": "1_june",
+        "value": "Детский"
+      },
+      {
+        "id": "halloween_violet",
+        "value": "Мистическое"
+      },
+      {
+        "id": "lego_cats",
+        "value": "Котики"
+      },
+      {
+        "id": "lego_auf",
+        "value": "Ауф"
+      },
+      {
+        "id": "lego_flowers",
+        "value": "Цветы"
+      },
+      {
+        "id": "vk_birthday_2026",
+        "value": "ВКонтакте 20"
+      },
+      {
+        "id": "lego_desert",
+        "value": "Пустыня"
+      },
+      {
+        "id": "emerald",
+        "value": "Зелёное"
+      },
+      {
+        "id": "lego_native",
+        "value": "Родное"
+      },
+      {
+        "id": "sberkot",
+        "value": "СберКот"
+      },
+      {
+        "id": "ice_rink",
+        "value": "На катке"
+      },
+      {
+        "id": "lego_box",
+        "value": "Коробка"
+      },
+      {
+        "id": "april_12",
+        "value": "Космос"
+      },
+      {
+        "id": "love_game",
+        "value": "Притяжение"
+      },
+      {
+        "id": "lego_sakura",
+        "value": "Сакура"
+      },
+      {
+        "id": "lofi",
+        "value": "Лоу-фай"
+      },
+      {
+        "id": "lego_black",
+        "value": "Чёрный"
+      },
+      {
+        "id": "new_year",
+        "value": "Новогоднее"
+      },
+      {
+        "id": "feast",
+        "value": "Фуршет"
+      },
+      {
+        "id": "lego_puppy",
+        "value": "Щенок"
+      },
+      {
+        "id": "lego_carpet",
+        "value": "Ковёр"
+      },
+      {
+        "id": "lego_pixelart",
+        "value": "Пиксели"
+      },
+      {
+        "id": "balls",
+        "value": "Шары на ёлке"
+      },
+      {
+        "id": "lagoon",
+        "value": "Голубое"
+      },
+      {
+        "id": "womens_day",
+        "value": "Весеннее"
+      },
+      {
+        "id": "lego_city",
+        "value": "Город"
+      }
+    ],
+    "uk": [
+      {
+        "id": "april_12",
+        "value": "Космос"
+      },
+      {
+        "id": "new_year",
+        "value": "Новорічне"
+      },
+      {
+        "id": "ice_rink",
+        "value": "На ковзанці"
+      },
+      {
+        "id": "twilight",
+        "value": "Сутінки"
+      },
+      {
+        "id": "lego_puppy",
+        "value": "Цуценя"
+      },
+      {
+        "id": "lego_city",
+        "value": "Місто"
+      },
+      {
+        "id": "crimson",
+        "value": "Червоне"
+      },
+      {
+        "id": "vk17",
+        "value": "Святкове"
+      },
+      {
+        "id": "lego_auf",
+        "value": "Ауф"
+      },
+      {
+        "id": "vk_birthday_2026",
+        "value": "ВКонтакте 20"
+      },
+      {
+        "id": "lego_bridge",
+        "value": "Міст"
+      },
+      {
+        "id": "lego_carpet",
+        "value": "Килим"
+      },
+      {
+        "id": "midnight",
+        "value": "Синє"
+      },
+      {
+        "id": "lofi",
+        "value": "Лоу-фай"
+      },
+      {
+        "id": "lego_pixelart",
+        "value": "Пікселі"
+      },
+      {
+        "id": "lego_zinger",
+        "value": "Зінгер"
+      },
+      {
+        "id": "halloween_orange",
+        "value": "Гарбузове"
+      },
+      {
+        "id": "disco",
+        "value": "Диско"
+      },
+      {
+        "id": "warming",
+        "value": "Зимовий затишок"
+      },
+      {
+        "id": "lego_native",
+        "value": "Рідне"
+      },
+      {
+        "id": "gamer",
+        "value": "Геймерське"
+      },
+      {
+        "id": "lego_flowers",
+        "value": "Квіти"
+      },
+      {
+        "id": "november_4",
+        "value": "Єдність"
+      },
+      {
+        "id": "lego_mountains",
+        "value": "Гори"
+      },
+      {
+        "id": "on_rest",
+        "value": "На відпочинку"
+      },
+      {
+        "id": "halloween_violet",
+        "value": "Містичне"
+      },
+      {
+        "id": "lego_cats",
+        "value": "Котики"
+      },
+      {
+        "id": "lego_game",
+        "value": "Гра"
+      },
+      {
+        "id": "lego_forest",
+        "value": "Ліс"
+      },
+      {
+        "id": "lego_inferno",
+        "value": "Інферно"
+      },
+      {
+        "id": "lego_sakura",
+        "value": "Сакура"
+      },
+      {
+        "id": "unicorn",
+        "value": "Ніжне"
+      },
+      {
+        "id": "feast",
+        "value": "Фуршет"
+      },
+      {
+        "id": "to_stars",
+        "value": "До зірок"
+      },
+      {
+        "id": "retrowave",
+        "value": "Ретровейв"
+      },
+      {
+        "id": "marine",
+        "value": "Морське"
+      },
+      {
+        "id": "sberkot",
+        "value": "СберКіт"
+      },
+      {
+        "id": "lego_desert",
+        "value": "Пустеля"
+      },
+      {
+        "id": "candy",
+        "value": "Рожеве"
+      },
+      {
+        "id": "lego_clouds",
+        "value": "Хмари"
+      },
+      {
+        "id": "lego_sky",
+        "value": "Небо"
+      },
+      {
+        "id": "gifts",
+        "value": "Подарунки"
+      },
+      {
+        "id": "1_september",
+        "value": "День знань"
+      },
+      {
+        "id": "1_june",
+        "value": "Дитячий"
+      },
+      {
+        "id": "sunset",
+        "value": "Помаранчеве"
+      },
+      {
+        "id": "may_9",
+        "value": "9 Мая"
+      },
+      {
+        "id": "womens_day",
+        "value": "Весняне"
+      },
+      {
+        "id": "mable",
+        "value": "Стандартне"
+      },
+      {
+        "id": "emerald",
+        "value": "Зелене"
+      },
+      {
+        "id": "love_game",
+        "value": "Тяжіння"
+      },
+      {
+        "id": "lego_field",
+        "value": "Поле"
+      },
+      {
+        "id": "lego_black",
+        "value": "Чорний"
+      },
+      {
+        "id": "valentine",
+        "value": "Романтичне"
+      },
+      {
+        "id": "craft_toy",
+        "value": "Упаковка"
+      },
+      {
+        "id": "balls",
+        "value": "Кульки на ялинці"
+      },
+      {
+        "id": "lego_main",
+        "value": "Небо"
+      },
+      {
+        "id": "lego_box",
+        "value": "Коробка"
+      },
+      {
+        "id": "frost",
+        "value": "Крижане"
+      },
+      {
+        "id": "lagoon",
+        "value": "Блакитне"
+      },
+      {
+        "id": "warm_valentine",
+        "value": "Амурне"
+      }
+    ]
+  }
+}
